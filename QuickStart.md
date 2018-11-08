@@ -1,36 +1,31 @@
-### Quick Start ewsdocker/debian-base:9.5.5
+### Quick Start ewsdocker/alpine-base:3.8.0
 
-The information on this page has been designed to get the **ewsdocker/debian-base** container built as quickly as possible.  
-
-____  
-
-### What's new or changed in this version?  
-Version notes are available on the [ewsdocker wiki](https://github.com/ewsdocker/ewsdocker.github.io/wiki) at [notes-debian-base](https://github.com/ewsdocker/ewsdocker.github.io/wiki/notes-debian-base).  
+The information on this page has been designed to get the **ewsdocker/alpine-base** container built as quickly as possible.  
 
 ____  
 
-**ewsdocker/debian-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Debian 9**.  It adds several system utilities and libraries that are nominally required to properly utilize the **library/debian** docker image, and adds system initialization and supervisor functions for better control.  
+**ewsdocker/alpine-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Alpine Linux**.  It adds several system utilities and libraries that are nominally required to properly utilize the **alpine-linux** docker image, and adds system initialization and supervisor functions for better control.  
 
-A pre-made docker image of **ewsdocker/debian-base** is available from [ewsdocker/debian-base](https://hub.docker.com/r/ewsdocker/debian-base/) at [Docker Hub](https://hub.docker.com).  
+A pre-made docker image of **ewsdocker/alpine-base** is available from [ewsdocker/alpine-base](https://hub.docker.com/r/ewsdocker/alpine-base/) at [Docker Hub](https://hub.docker.com).  
 ______  
 
-### Installing ewsdocker/debian-base  
+### Installing ewsdocker/alpine-base  
 
-The following scripts will download the selected **ewsdocker/debian-base** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
+The following scripts will download the selected **ewsdocker/alpine-base** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.5</dt><dd>
+ <dt>ewsdocker/alpine-base:3.8.0</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-9.5.5:/root \
-               --name=debian-base-9.5.5 \
-           ewsdocker/debian-base:9.5.5 lms-setup  
+               -v ${HOME}/.config/docker/alpine-base-3.8.0:/root \
+               --name=alpine-base-3.8.0 \
+           ewsdocker/alpine-base:3.8.0 lms-setup  
 
   </dd>
  </dt>
@@ -61,7 +56,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>&nbsp;/root&nbsp;</th>
-   <td>~/.config/docker/debian-base-9.5.5</td>
+   <td>~/.config/docker/alpine-base-3.8.0</td>
   </tr>
  </tbody>
 </table>
@@ -96,8 +91,10 @@ ____
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
 <ol>
  <li>the executable scripts have been copied to <b>~/bin</b>;</li>
- <li>the application desktop file(s) have been copied to <b>~/.local/share/applications</b>, and are availablie in any <i>task bar</i> menu;</li>
- <li>the associated <b>debian-base-"version"</b> executable script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names;</li>
+ <li>the associated <b>alpine-base-"version"</b> executable script (shown below) will be found in <b>~/.local/bin</b>;</li>
+ <ol> 
+   <b>NOTE:</b> Execution script(s) <i>should</i> be customized with proper local volume names.</li>
+ </ol>
 </ol> 
 
 ____  
@@ -106,15 +103,15 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-base:9.5.5</dt><dd>
+ <dt>ewsdocker/alpine-base:3.8.0</dt><dd>
   
     docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/workspace-base-9.5.5:/workspace \
-           -v ${HOME}/.config/docker/debian-base-9.5.5:/root \
-           --name=debian-base-9.5.5 \
-       ewsdocker/debian-base:9.5.5  
+           -v ${HOME}/workspace-base-3.8.0:/workspace \
+           -v ${HOME}/.config/docker/alpine-base-3.8.0:/root \
+           --name=alpine-base-3.8.0 \
+       ewsdocker/alpine-base:3.8.0  
 
   </dd>
  </dt>
@@ -128,7 +125,7 @@ ____
 **Test 1**  
 Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
 
-    docker exec -it -t debian-base-9.5.5  
+    docker exec -it -t alpine-base-3.8.0  
 
 
 Press the Ctrl/C combination and the container should exit, something similar to  
@@ -146,7 +143,7 @@ The following locale is automatically created in the image:
     locale-gen en_US
     update-locale LANG=C.UTF-8 LC_MESSAGES=POSIX  
   
-This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the **ewsdocker/debian-base** image. 
+This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the **ewsdocker/alpine-base** image. 
 
 ------
 
@@ -183,8 +180,8 @@ ______
 
 Documentation for this docker image is provided by the original [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image documentation at https://github.com/nimmis/docker-ubuntu.  
 
-When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/debian-base**, and **ubuntu** with **debian**.  The provided functions and utilities are identical to the original image, except that they are being run under **Debian**.  
+When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/alpine-base**, and **ubuntu** with **alpine**.  The provided functions and utilities are identical to the original image, except that they are being run under **alpine**.  
 
 ____
 
-[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-base/wiki/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Bleeding-edge Testing](https://github.com/ewsdocker/debian-base/wiki/EdgeTesting)  
+[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/alpine-base/wiki/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Bleeding-edge Testing](https://github.com/ewsdocker/alpine-base/wiki/EdgeTesting)  

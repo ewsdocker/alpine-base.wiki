@@ -17,7 +17,7 @@ ____
 The following Wiki pages are available:  
 
   - [Quick Start](https://github.com/ewsdocker/alpine-base/wiki/QuickStart)  
-    + An overview of alpine-Base.  
+    + An overview of **alpine-base**.  
   - [Bleeding-edge Testing](https://github.com/ewsdocker/alpine-base/wiki/EdgeTesting)  
     + Test drive the latest **Bleeding-edge** version, if it exists.  For the strong-at-heart.  
   - [Docker Tags](https://github.com/ewsdocker/alpine-base/wiki/Docker-Tags)  
