@@ -4,7 +4,7 @@ The information on this page has been designed to get the **ewsdocker/alpine-bas
 
 ____  
 
-**ewsdocker/alpine-base** is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with **Alpine Linux**.  It adds several system utilities and libraries that are nominally required to properly utilize the **alpine-linux** docker image, and adds system initialization and supervisor functions for better control.  
+**ewsdocker/alpine-base** is a version of the [nimmis/alpine-micro](https://github.com/nimmis/alpine-micro) docker image modified for use with **Alpine Linux**.  It adds several system utilities and libraries that are nominally required to properly utilize the **alpine-linux** docker image, and adds system initialization and supervisor functions for better control.  
 
 A pre-made docker image of **ewsdocker/alpine-base** is available from [ewsdocker/alpine-base](https://hub.docker.com/r/ewsdocker/alpine-base/) at [Docker Hub](https://hub.docker.com).  
 ______  
@@ -123,54 +123,32 @@ ____
 **Simple tests**  
 
 **Test 1**  
-Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *base*.  The docker container will display it's startup status, something like this:  
+Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *alpine-base-3.8.0*.  The docker container will display the root bash prompt 
 
-    docker exec -it -t alpine-base-3.8.0  
-
-
-Press the Ctrl/C combination and the container should exit, something similar to  
-
-    *** Shutting down supervisor daemon (PID 6)...  
-    sh: 1: ps: not found  
-    *** Killing all processes...  
+    #
 
 ______  
-
-**locale**  
-
-The following locale is automatically created in the image:  
-
-    locale-gen en_US
-    update-locale LANG=C.UTF-8 LC_MESSAGES=POSIX  
-  
-This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the **ewsdocker/alpine-base** image. 
-
-------
 
 #### Packages  
 Among the additional packages are   
 
 <ul>
-  <li><b>apt</b></li>
-  <li><b>apt-transport-https</b></li>  
-  <li><b>cron</b></li> 
+  <li><b>bash</b></li>
+  <li><b>bash-doc</b></li>
+  <li><b>bash-completion</b></li>
+  <li><b>binutils</b></li>
+  <li><b>coreutils</b></li>
   <li><b>curl</b></li>
-  <li><b>git</b></li>
-  <li><b>less</b></li>
-  <li><b>libcurl3-gnutls</b></li>
-  <li><b>locales</b></li>
-  <li><b>logrotate</b></li> 
-  <li><b>lsb_release</b></li>
-  <li><b>nano</b></li> 
-  <li><b>patch</b></li> 
-  <li><b>psmisc</b></li>
-  <li><b>software-properties-common</b></li>
-  <li><b>sudo</b></li> 
-  <li><b>supervisor</b></li>
-  <li><b>syslog-ng</b></li> 
-  <li><b>syslog-ng-core</b></li> 
-  <li><b>unzip</b></li> 
-  <li><b>wget</b></li> 
+  <li><b>dbus</b></li>
+  <li><b>findutils</b></li>
+  <li><b>grep</b></li>
+  <li><b>nano</b></li>
+  <li><b>pciutils</b></li>
+  <li><b>shadow</b></li>
+  <li><b>unzip</b></li>
+  <li><b>usbutils</b></li>
+  <li><b>util-linux</b></li>
+  <li><b>wget</b></li>
   <li><b>zip</b></li>
 </ul>  
 
