@@ -12,7 +12,7 @@ The following table shows the relationship between the current **Docker Tag** _n
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan="3"><br><center>&nbsp;Stable&nbsp;</center></th></tr>
+    <tr><th colspan="3"><br><center>&nbsp;Latest&nbsp;</center></th></tr>
     <tr>
       <td>&nbsp;<b>3.8.1</b></td>
       <td>&nbsp;<b>3.8.1</b></td>
