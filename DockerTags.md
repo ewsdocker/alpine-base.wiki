@@ -12,19 +12,19 @@ The following table shows the relationship between the current **Docker Tag** _n
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan="3"><center>&nbsp;Stable&nbsp;</center></th></tr>
+    <tr><th colspan="3"><br><center>&nbsp;Stable&nbsp;</center></th></tr>
     <tr>
       <td>&nbsp;<b>3.8.1</b></td>
       <td>&nbsp;<b>3.8.1</b></td>
       <td>&nbsp;<b>3.8</b></td>
     </tr>
-    <tr><th colspan="3"><center>&nbsp;Edge&nbsp;</center></th></tr>
+    <tr><th colspan="3"><br><center>&nbsp;Edge&nbsp;</center></th></tr>
     <tr>
       <td>&nbsp;<b>edge</b></td>
       <td>&nbsp;3.8.2</td>
       <td>&nbsp;edge</td>
     </tr>
-    <tr><th colspan="3"><center>&nbsp;History&nbsp;</center></th></tr>
+    <tr><th colspan="3"><br><center>&nbsp;History&nbsp;</center></th></tr>
     <tr>
       <td>&nbsp;<b>3.8.1</b></td>
       <td>&nbsp;3.8.1</td>
@@ -35,7 +35,6 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td>&nbsp;3.8.0</td>
       <td>&nbsp;3.7</td>
     </tr>
-    <tr><td colspan="3">&nbsp;</td></tr>
   </tbody>
 </table>  
 
