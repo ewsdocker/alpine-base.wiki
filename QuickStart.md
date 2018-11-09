@@ -1,10 +1,10 @@
-### Quick Start ewsdocker/alpine-base:3.8.0
+### Quick Start ewsdocker/alpine-base:3.8.1
 
 The information on this page has been designed to get the **ewsdocker/alpine-base** container built as quickly as possible.  
 
 ____  
 
-**ewsdocker/alpine-base** is a version of the [nimmis/alpine-micro](https://github.com/nimmis/alpine-micro) docker image modified for use with **Alpine Linux**.  It adds several system utilities and libraries that are nominally required to properly utilize the **alpine-linux** docker image, and adds system initialization and supervisor functions for better control.  
+**ewsdocker/alpine-base** is a version of the [nimmis/docker-alpine-micro](https://github.com/nimmis/docker-alpine-micro) docker image modified for use with **Alpine Linux**.  It adds several system utilities and libraries that are nominally required to properly utilize the **alpine-linux** docker image, and adds system initialization and supervisor functions for better control.  
 
 A pre-made docker image of **ewsdocker/alpine-base** is available from [ewsdocker/alpine-base](https://hub.docker.com/r/ewsdocker/alpine-base/) at [Docker Hub](https://hub.docker.com).  
 ______  
@@ -16,16 +16,16 @@ The following scripts will download the selected **ewsdocker/alpine-base** image
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/alpine-base:3.8.0</dt><dd>
+ <dt>ewsdocker/alpine-base:3.8.1</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-base-3.8.0:/root \
-               --name=alpine-base-3.8.0 \
-           ewsdocker/alpine-base:3.8.0 lms-setup  
+               -v ${HOME}/.config/docker/alpine-base-3.8.1:/root \
+               --name=alpine-base-3.8.1 \
+           ewsdocker/alpine-base:3.8.1 lms-setup  
 
   </dd>
  </dt>
@@ -56,7 +56,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>&nbsp;/root&nbsp;</th>
-   <td>~/.config/docker/alpine-base-3.8.0</td>
+   <td>~/.config/docker/alpine-base-3.8.1</td>
   </tr>
  </tbody>
 </table>
@@ -103,15 +103,15 @@ ____
 
 
 <dl>
- <dt>ewsdocker/alpine-base:3.8.0</dt><dd>
+ <dt>ewsdocker/alpine-base:3.8.1</dt><dd>
   
     docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/workspace-base-3.8.0:/workspace \
-           -v ${HOME}/.config/docker/alpine-base-3.8.0:/root \
-           --name=alpine-base-3.8.0 \
-       ewsdocker/alpine-base:3.8.0  
+           -v ${HOME}/workspace-base-3.8.1:/workspace \
+           -v ${HOME}/.config/docker/alpine-base-3.8.1:/root \
+           --name=alpine-base-3.8.1 \
+       ewsdocker/alpine-base:3.8.1  
 
   </dd>
  </dt>
@@ -123,7 +123,7 @@ ____
 **Simple tests**  
 
 **Test 1**  
-Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *alpine-base-3.8.0*.  The docker container will display the root bash prompt 
+Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *alpine-base-3.8.1*.  The docker container will display the root bash prompt 
 
     #
 
@@ -156,9 +156,7 @@ ______
 
 **Documentation**  
 
-Documentation for this docker image is provided by the original [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image documentation at https://github.com/nimmis/docker-ubuntu.  
-
-When following the narrative, replace [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) with **ewsdocker/alpine-base**, and **ubuntu** with **alpine**.  The provided functions and utilities are identical to the original image, except that they are being run under **alpine**.  
+Additional documentation for this docker image is provided by the original [nimmis/docker-alpine-micro](https://github.com/nimmis/docker-alpine-micro) docker image documentation at https://github.com/nimmis/docker-alpine-micro.  
 
 ____
 

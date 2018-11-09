@@ -1,4 +1,4 @@
-## ewsdocker/alpine-base:3.8.0  
+## ewsdocker/alpine-base:3.8.1  
 **ewsdocker/alpine-base** is based upon the latest version of the [nimmis/alpine-micro](https://github.com/nimmis/alpine-micro) docker image. It adds several system utilities and libraries that are normally included in **ewsdocker** **Linux Alpine**-based projects.  
 
 

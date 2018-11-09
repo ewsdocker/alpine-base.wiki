@@ -8,28 +8,40 @@ The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in 
 Other GitHub source tags, if available, can be selected in the **Branch** selection box.  
 ____  
 
-The following table shows the relationship between the current **Docker Tag** _name_ **GitHub** _version_, and **Alpine** _version_:  
+The following table shows the relationship between the current **Docker Tag** _name_ **GitHub** _version_, and **nimmis/alpine-micro** _version_:  
 
 <table border=1>
   <thead>
     <tr>
       <th>&nbsp;Docker Tag&nbsp;</th>
       <th>&nbsp;GitHub Version&nbsp;</th>
-      <th>&nbsp;Alpine Version&nbsp;</th>
+      <th>&nbsp;alpine-micro&nbsp;</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td colspan="3">&nbsp;</td></tr>
+    <tr><th colspan="3"><center>&nbsp;Stable&nbsp;</center></th></tr>
     <tr>
-      <th>edge</th>
-      <th>3.8.1</th>
-      <th>edge</th>
+      <td>&nbsp;<b>3.8.1</b></td>
+      <td>&nbsp;<b>3.8.1</b></td>
+      <td>&nbsp;<b>3.8</b></td>
     </tr>
-    <tr><td colspan="3">&nbsp;</td></tr>
+    <tr><th colspan="3"><center>&nbsp;Edge&nbsp;</center></th></tr>
     <tr>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>3.7</th>
+      <td>&nbsp;<b>edge</b></td>
+      <td>&nbsp;3.8.2</td>
+      <td>&nbsp;edge</td>
+    </tr>
+    <tr><th colspan="3"><center>&nbsp;History&nbsp;</center></th></tr>
+    <tr>
+      <td>&nbsp;<b>3.8.1</b></td>
+      <td>&nbsp;3.8.1</td>
+      <td>&nbsp;3.8</td>
+    </tr>
+    <tr>
+      <td>&nbsp;<b>3.8.0</b></td>
+      <td>&nbsp;3.8.0</td>
+      <td>&nbsp;3.7</td>
+    </tr>
     <tr><td colspan="3">&nbsp;</td></tr>
   </tbody>
 </table>  
