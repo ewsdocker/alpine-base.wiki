@@ -1,4 +1,4 @@
-### Quick Start ewsdocker/alpine-base:3.8.1
+### Quick Start ewsdocker/alpine-base:3.10.0
 
 The information on this page has been designed to get the **ewsdocker/alpine-base** container built as quickly as possible.  
 
@@ -16,16 +16,16 @@ The following scripts will download the selected **ewsdocker/alpine-base** image
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/alpine-base:3.8.1</dt><dd>
+ <dt>ewsdocker/alpine-base:3.10.0</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-base-3.8.1:/root \
-               --name=alpine-base-3.8.1 \
-           ewsdocker/alpine-base:3.8.1 lms-setup  
+               -v ${HOME}/.config/docker/alpine-base-3.10.0:/root \
+               --name=alpine-base-3.10.0 \
+           ewsdocker/alpine-base:3.10.0 lms-setup  
 
   </dd>
  </dt>
@@ -56,7 +56,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>&nbsp;/root&nbsp;</th>
-   <td>~/.config/docker/alpine-base-3.8.1</td>
+   <td>~/.config/docker/alpine-base-3.10.0</td>
   </tr>
  </tbody>
 </table>
@@ -103,15 +103,15 @@ ____
 
 
 <dl>
- <dt>ewsdocker/alpine-base:3.8.1</dt><dd>
+ <dt>ewsdocker/alpine-base:3.10.0</dt><dd>
   
     docker run -d \
            --rm \
            -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/workspace-base-3.8.1:/workspace \
-           -v ${HOME}/.config/docker/alpine-base-3.8.1:/root \
-           --name=alpine-base-3.8.1 \
-       ewsdocker/alpine-base:3.8.1  
+           -v ${HOME}/workspace-base-3.10.0:/workspace \
+           -v ${HOME}/.config/docker/alpine-base-3.10.0:/root \
+           --name=alpine-base-3.10.0 \
+       ewsdocker/alpine-base:3.10.0  
 
   </dd>
  </dt>
@@ -123,7 +123,7 @@ ____
 **Simple tests**  
 
 **Test 1**  
-Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *alpine-base-3.8.1*.  The docker container will display the root bash prompt 
+Copy the docker command above (**Creating a container**) and paste it into a docker host command line to create a temporary docker container named *alpine-base-3.10.0*.  The docker container will display the root bash prompt 
 
     #
 

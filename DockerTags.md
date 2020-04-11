@@ -14,17 +14,22 @@ The following table shows the relationship between the current **Docker Tag** _n
   <tbody>
     <tr><th colspan="3"><br><center>&nbsp;Latest&nbsp;</center></th></tr>
     <tr>
-      <td>&nbsp;<b>3.8.1</b></td>
-      <td>&nbsp;<b>3.8.1</b></td>
-      <td>&nbsp;<b>3.8</b></td>
+      <td>&nbsp;<b>3.10.0</b></td>
+      <td>&nbsp;<b>3.10.0</b></td>
+      <td>&nbsp;<b>3.10</b></td>
     </tr>
-    <tr><th colspan="3"><br><center>&nbsp;Edge&nbsp;</center></th></tr>
+    <tr><th colspan="3"><br><center>&nbsp;Tag Release&nbsp;</center></th></tr>
     <tr>
-      <td>&nbsp;<b>edge</b></td>
-      <td>&nbsp;3.8.2</td>
-      <td>&nbsp;edge</td>
+      <td>&nbsp;<b>3.10.0</b></td>
+      <td>&nbsp;3.10.0</td>
+      <td>&nbsp;<b>3.10</b></td>
     </tr>
     <tr><th colspan="3"><br><center>&nbsp;History&nbsp;</center></th></tr>
+    <tr>
+      <td>&nbsp;<b>3.10.0</b></td>
+      <td>&nbsp;3.10.0</td>
+      <td>&nbsp;<b>3.10</b></td>
+    </tr>
     <tr>
       <td>&nbsp;<b>3.8.1</b></td>
       <td>&nbsp;3.8.1</td>
